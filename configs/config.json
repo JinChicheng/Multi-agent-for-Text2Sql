@@ -1,0 +1,44 @@
+{
+  "model_configs": {
+    "schema_linker": {
+      "model_name": "deepseek-v3-1-terminus",
+      "api_key": "",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3"
+    },
+    "planner": {
+      "model_name": "kimi-k2-thinking-251104",
+      "api_key": "",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3"
+    },
+    "sqlgen_agent": {
+      "model_name": "doubao-seed-1-6-251015",
+      "api_key": "",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3"
+    },
+    "debugger": {
+      "model_name": "doubao-seed-code-preview-251028",
+      "api_key": "",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3"
+    }
+  },
+  "file_paths": {
+    "schema_path": "schema.json",
+    "few_shots": {
+      "schema_linker": "few_shots/schema_linker_fewshots.json",
+      "planner": "few_shots/planner_fewshots.json",
+      "sqlgen": "few_shots/sqlgen_fewshots.json",
+      "debugger": "few_shots/debugger_fewshots.json"
+    },
+    "output_path": "results/generated_sql_results.json"
+  },
+  "database_config": {
+    "starrocks": {
+      "host": "127.0.0.1",
+      "port": 9030,
+      "user": "root",
+      "password": "",
+      "database": "tencent"
+    }
+  },
+  "max_debug_attempts": 3
+}
